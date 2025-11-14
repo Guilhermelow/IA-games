@@ -10,7 +10,6 @@ const markdownToHTML = (text) => {
     return converter.makeHtml(text)
 }
 
-// AIzaSyCAXuKvi6sIH_dqXaq7FHNkC2m4g2Wj2NA
 const perguntarAI = async (question, game, apiKey) => {
     const model = "gemini-2.0-flash"
     const geminiURL = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`
@@ -96,5 +95,6 @@ const enviarFormulario = async (event) => {
         askButton.classList.remove('loading')
     }
 }
+
 
 form.addEventListener('submit', enviarFormulario)
